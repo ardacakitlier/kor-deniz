@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Kör Deniz</title>
+<meta name="claude:search" content="Kör Deniz, tarayıcıda oynanan Türkçe bir fener bekçisi oyunu. Oyuncu fareyle fenerin ışığını yönetip kayıp gemileri kayalar, gölgeler ve sirenler arasından iskeleye getirir. Yedi gecelik bir hikâyesi, geliştirmeleri ve sonsuz modu var. Görünümü siyah levhaya kazınmış gravür gibi, 3B çizilir. Türü: atmosferik strateji ve refleks oyunu, lighthouse keeper game.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,600;1,400&family=Rakkas&display=swap" rel="stylesheet">
+<style>
+/*CSS*/
+</style>
+</head>
+<body data-s="title">
+<canvas id="c" aria-label="Oyun alanı: gece denizi ve deniz feneri"></canvas>
+
+<div id="hud"><div id="ships" aria-live="off"></div><button id="b-p" aria-label="Duraklat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg></button></div>
+<div id="toasts" aria-live="polite"></div>
+<div id="cap" role="status"></div>
+<div id="pads"><button id="p-s">Kepenk</button><button id="p-f">Odakla</button></div>
+
+<main>
+<section class="scr on" id="s-title">
+  <h1>Kör Deniz</h1>
+  <p>Otuz yıldır sönük duran bir feneri yakıyorsun. Karanlıkta kaybolan gemileri ışığınla eve getir.</p>
+  <nav><button id="b-cont" class="pri" hidden></button><button id="b-new" class="pri" data-first>Feneri yak</button><button id="b-end" hidden>Sonsuz gece</button><button id="b-log" hidden>Kayıt defteri</button></nav>
+  <div class="small"><button class="snd">Sesi kapat</button><button id="b-full">Tam ekran</button></div>
+</section>
+
+<section class="scr" id="s-journal"><h2 id="j-h"></h2><div id="j-t"></div><p class="turn">Telefonu yan çevirirsen deniz büyür.</p><nav><button id="b-j" class="pri" data-first>Feneri yak</button></nav></section>
+<section class="scr" id="s-play"></section>
+
+<section class="scr veil" id="s-result"><div>
+  <h2 id="r-h"></h2><p id="r-p"></p><ul id="r-l"></ul>
+  <h3>Fenere bir şey ekle</h3><div id="r-c"></div>
+</div></section>
+
+<section class="scr veil" id="s-fail"><div><h2 id="f-h"></h2><p id="f-p"></p><nav><button id="b-ret" class="pri" data-first>Yeniden dene</button><button id="b-fq">Ana ekran</button></nav></div></section>
+
+<section class="scr veil" id="s-pause"><div><h2>Duraklatıldı</h2>
+  <dl><dt>Fare</dt><dd>Işığı çevirir</dd><dt>Sol düğme, basılı</dt><dd>Işığı odaklar, yağ harcar</dd><dt>Boşluk ya da sağ düğme, basılı</dt><dd>Kepengi kapatır</dd><dt>A ve D, W</dt><dd>Klavyeyle çevir, odakla</dd></dl>
+  <nav><button id="b-res" class="pri" data-first>Devam et</button><button class="snd">Sesi kapat</button><button id="b-quit">Ana ekran</button></nav></div></section>
+
+<section class="scr" id="s-end"><div id="e-t" aria-live="polite"></div><div id="e-n"></div><nav><button id="b-e" class="pri" data-first>Devam</button></nav></section>
+<section class="scr veil" id="s-log"><div><h2>Kayıt defteri</h2><div id="l-t"></div><nav><button id="b-lx" class="pri" data-first>Kapat</button></nav></div></section>
+</main>
+<p id="nogl" hidden>Bu tarayıcı WebGL2 desteklemiyor. Oyunu güncel bir Chrome, Edge ya da Firefox ile aç.</p>
+<script>
+{
+/*JS*/
+}
+</script>
+</body>
+</html>
